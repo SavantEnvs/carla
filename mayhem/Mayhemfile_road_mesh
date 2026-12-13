@@ -1,0 +1,12 @@
+project: savantenvs/carla
+target: road_mesh
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_road_mesh
+    libfuzzer: true
+    timeout: 60
+    max_length: 262144
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/road_mesh/testsuite
