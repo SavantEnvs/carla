@@ -1,0 +1,8 @@
+xodr_loaded 1
+xodr_waypoints_2m 114
+xodr_topology 14
+xodr_road_entries 12
+xodr_junction_boxes 1
+xodr_crosswalk_points 0
+xodr_mesh_vertices 100
+xodr_trees 9
