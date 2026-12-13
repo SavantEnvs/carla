@@ -1,0 +1,12 @@
+project: savantenvs/carla
+target: osm2odr
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_osm2odr
+    libfuzzer: true
+    timeout: 30
+    max_length: 262144
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/osm2odr/testsuite

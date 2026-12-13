@@ -1,0 +1,4 @@
+sensor_frame 7
+sensor_image_width 2
+sensor_image_height 2
+sensor_image_pixel3_r 14

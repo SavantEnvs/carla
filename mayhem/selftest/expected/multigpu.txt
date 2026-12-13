@@ -1,0 +1,4 @@
+multigpu_status complete
+multigpu_skipped 1
+multigpu_frame 42
+multigpu_frametime_frame 42

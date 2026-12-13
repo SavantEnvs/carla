@@ -1,0 +1,9 @@
+osm_xodr_roads 3
+osm_xodr_loaded 1
+osm_waypoints_2m 263
+osm_topology 5
+osm_road_entries 5
+osm_junction_boxes 1
+osm_crosswalk_points 0
+osm_mesh_vertices 40
+osm_trees 27

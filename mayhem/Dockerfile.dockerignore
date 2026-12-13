@@ -1,0 +1,3 @@
+# Build outputs never belong in the image build context (the image rebuilds them).
+Build/
+mayhem/bin/
